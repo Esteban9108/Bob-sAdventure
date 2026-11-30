@@ -1,3 +1,100 @@
+[data-page] {
+  display: none;
+}
+
+[data-page].active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+[data-page="menu-screen"].active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background: #00f0ff;
+  padding: 24px;
+  box-sizing: border-box;
+}
+[data-page="game-over"] {
+    display: none;
+    min-height: 100vh;
+    background: #0e0b16;
+    color: #f4f0ff;
+}
+
+[data-page="game-over"].active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+[data-page="game-over"] h1,
+[data-page="game-over"] p {
+    color: #f4f0ff;
+    margin: 8px 0 16px;
+}
+
+.menu-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  width: 100%;
+  max-width: 780px;
+  background: #141224;
+  color: #ffffff;
+  border: 3px solid #141224;
+  border-radius: 14px;
+  padding: 28px 32px;
+  box-shadow: 0 12px 0 rgba(20, 18, 36, 0.25);
+  box-sizing: border-box;
+}
+
+.menu-card {
+  flex: 1;
+  text-align: left;
+}
+
+.menu-card h1 {
+  margin: 0 0 8px;
+  font-size: 1.85rem;
+  color: #ffffff;
+}
+
+.menu-subtitle {
+  margin: 0 0 20px;
+  color: #d6d2f0;
+}
+
+.menu-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.menu-bob-showcase {
+  flex: 0 0 180px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  border: 2px solid #4c4673;
+}
+
+.menu-bob-img {
+  width: 130px;
+  height: 130px;
+  object-fit: contain;
+}
+
 body{
     display: flex;
     flex-direction: column;
@@ -43,12 +140,174 @@ body{
     height: 13px;
     background-color: red;
     border: 1px solid black;
-    margin: 6px 0;
+    overflow: hidden
 }
 
 .health-bar-fill{
     height: 100%;
     width: 100%;
     background-color: greenyellow;
-    width: 100%;
+    border-radius: 6px;
+}
+.player-bob-img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    margin: 4px auto;
+    display: block;
+    transform: scaleX(-1);
+}
+
+.enemy-img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    margin: 4px auto;
+    display: block;
+
+}
+
+/*Background styling adapted from Gemini suggestion.*/
+#bottom-screen {
+  position: relative;
+  width: 100%;
+  min-height: 360px;
+  background: radial-gradient(circle at center, #25223b 0%, #13111f 100%) !important;
+  color: #f4f2ff;
+  border: 2px solid #4c4673;
+  border-radius: 12px;
+  padding: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.bottom-top-bar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  z-index: 3;
+}
+
+#floating-elements-arena.elements-arena {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 220px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.selection-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  z-index: 3;
+}
+
+.bottom-action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+  z-index: 3;
+}
+
+.elements-arena {
+  position: relative;
+  flex: 1;
+  min-height: 185px;
+  width: 100%;
+}
+/*Button and background styling adapted from Gemini suggestion.*/
+.element-bubble {
+  position: absolute;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%; /*makes the corners rounded by half the width, so the four corners meet
+  and become a circle.*/
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  background: #f4f6fb;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  will-change: transform;
+}
+
+.element-bubble:hover {
+  transform: scale(1.06);
+}
+
+.element-bubble.selected {
+  border-color: #ffd447;
+  box-shadow: 0 0 0 3px rgba(255, 212, 71, 0.45), 0 8px 18px rgba(0, 0, 0, 0.55);
+}
+
+.element-bubble img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.selection-bar {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+  z-index: 2;
+}
+
+.selected-slots {
+  display: flex;
+  gap: 8px;
+}
+
+.slot-pill {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e6e3f5;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.bottom-action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  z-index: 2;
+}
+
+.ds-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #3b3554;
+  color: #f3f0ff;
+}
+
+.cast-btn {
+  background: #ff9f1c;
+  color: #181326;
+}
+
+.cast-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
 }
