@@ -1,8 +1,8 @@
 Bob the Cat: Sorcerer Supreme
 
-A turn-based battle demo where Bob the cat is trying his very best to become the best sorcerer. Channel the elements of the world and defeat 7 enemies to win.
+A turn-based battle demo where Bob the cat is trying his very best to become the best sorcerer. Channel the elements of the world and defeat 7 enemies to win. If Bob's HP hits 0, you lose.
 
-## Controls
+Controls
 
 - Switch Style changes Bob's sprite on the menu.
 - Play starts the fight.
@@ -13,7 +13,7 @@ A turn-based battle demo where Bob the cat is trying his very best to become the
 
 Enemies
 
-Dire Wolf, Goblin, and The Big Rat cycle in order. Each has one attack. After 7 defeats, Bob wins. If Bob's HP hits 0, you lose.
+Dire Wolf, Goblin, and The Big Rat cycle in that order. Each has one unqiue attack. 
 
 AI use
 
