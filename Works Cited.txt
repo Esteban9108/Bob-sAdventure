@@ -1,0 +1,39 @@
+W3Schools. (n.d.). JavaScript HTML DOM - document.getElementById(). w3schools.com/jsref/met_document_getelementbyid.asp
+
+W3Schools. (n.d.). HTML DOM addEventListener() method. w3schools.com/jsref/met_element_addeventlistener.asp
+
+W3Schools. (n.d.). JavaScript fetch API. w3schools.com/js/js_api_fetch.asp
+
+W3Schools. (n.d.). JavaScript async/await. w3schools.com/js/js_async.asp
+
+W3Schools. (n.d.). CSS border-radius property. w3schools.com/cssref/css3_pr_border-radius.php
+
+W3Schools. (n.d.). CSS position property. w3schools.com/cssref/pr_class_position.php
+
+W3Schools. (n.d.). HTML script defer attribute. w3schools.com/tags/att_script_defer.asp
+
+Mozilla Developer Network. (2024, September 19). Window.requestAnimationFrame(). MDN Web Docs. developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+
+Mozilla Developer Network. (2025, March 13). HTMLElement.dataset. MDN Web Docs. developer.mozilla.org/en-US/docs/Web/API/HTMLElement/dataset
+
+Mozilla Developer Network. (2024, October 8). transform. MDN Web Docs. developer.mozilla.org/en-US/docs/Web/CSS/transform
+
+W3Schools. (n.d.). JavaScript querySelectorAll(). w3schools.com/jsref/met_document_queryselectorall.asp
+
+W3Schools. (n.d.). HTML DOM classList property. w3schools.com/jsref/prop_element_classlist.asp
+
+W3Schools. (n.d.). JavaScript array map(). w3schools.com/jsref/jsref_map.asp
+
+W3Schools. (n.d.). JavaScript array filter(). w3schools.com/jsref/jsref_filter.asp
+
+W3Schools. (n.d.). JavaScript Math.random(). w3schools.com/jsref/jsref_random.asp
+
+W3Schools. (n.d.). CSS flexbox. w3schools.com/css/css3_flexbox.asp
+
+Genr8rs. (n.d.). Game taunt generator. genr8rs.com/Generator/Fun/GameTauntGenerator
+
+Zybooks. (2025). Web programming. Wiley. learn.zybooks.com
+
+P.S: I couldn't find the example render in Zybooks but I found the idea at 2.6.3 and 4.10.
+
+Google. (2025). Gemini (https://gemini.google.com/)

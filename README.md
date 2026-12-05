@@ -11,6 +11,13 @@ Controls
 - Refresh rebuilds the bubbles and spends your turn.
 - Play again on the game over screen starts a new run.
 
+- Elements
+  - Lightning deals 150 damage.
+  - Fire deals 120 damage.
+  - Water deals 100 damage.
+  - Nature heals 40 HP.
+  
+
 Enemies
 
 Dire Wolf, Goblin, and The Big Rat cycle in that order. Each has one unqiue attack. 
